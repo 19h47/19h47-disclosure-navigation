@@ -1,6 +1,5 @@
 import { resolve } from 'node:path';
 import { defineConfig } from 'vite';
-import dts from 'vite-plugin-dts';
 
 export default defineConfig(({ mode }) => {
 	// The demo, published by GitHub Pages from docs/
@@ -19,6 +18,5 @@ export default defineConfig(({ mode }) => {
 				fileName: 'index',
 			},
 		},
-		plugins: [dts({ exclude: ['lib/**/*.test.ts'] })],
 	};
 });

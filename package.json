@@ -38,21 +38,20 @@
 	"sideEffects": false,
 	"scripts": {
 		"dev": "vite",
-		"build": "vite build",
+		"build": "vite build && tsc -p tsconfig.build.json",
 		"build:docs": "vite build --mode docs",
 		"typecheck": "tsc --noEmit",
 		"test": "vitest run",
 		"test:watch": "vitest"
 	},
 	"devDependencies": {
-		"@vitest/browser-playwright": "^5.0.5",
-		"bootstrap": "^5.3.8",
-		"playwright": "^1.64.1",
+		"@vitest/browser-playwright": "^5.1.2",
+		"bootstrap": "^5.3.9",
+		"playwright": "^1.66.0",
 		"prismjs": "^1.30.0",
 		"typescript": "^7.0.2",
-		"vite": "^8.3.5",
-		"vite-plugin-dts": "^5.1.2",
-		"vitest": "^5.0.5"
+		"vite": "^8.4.4",
+		"vitest": "^5.1.2"
 	},
 	"publishConfig": {
 		"access": "public"
